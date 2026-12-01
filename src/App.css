@@ -1,0 +1,83 @@
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: system-ui, sans-serif;
+  color: #1f2937;
+}
+
+.compteur {
+  font-weight: 600;
+}
+
+.liste {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.info {
+  color: #4b5563;
+}
+
+.erreur {
+  color: #b91c1c;
+  margin: 0;
+}
+
+.carte {
+  border: 1px solid #dce2ec;
+  border-radius: 8px;
+  padding: 16px;
+  background: #ffffff;
+}
+
+.carte h3 {
+  margin: 0 0 8px;
+  color: #0b2a5b;
+}
+
+.carte button {
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  background: #c1121f;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.felicitations {
+  font-weight: 600;
+  color: #0b2a5b;
+}
+
+.formulaire {
+  display: grid;
+  gap: 12px;
+  max-width: 420px;
+  padding: 16px;
+  border: 1px solid #dce2ec;
+  border-radius: 8px;
+  background: #f7f8fa;
+}
+
+.formulaire label {
+  display: grid;
+  gap: 4px;
+}
+
+.formulaire input,
+.formulaire select {
+  padding: 6px 8px;
+}
+.carte.echec {
+  border-color: #c1121f;
+  background: #fff1f2;
+}
+
+.outils {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+}

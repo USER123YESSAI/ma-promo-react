@@ -1,0 +1,7 @@
+[
+ { "id": 1, "nom": "Awa Diop", "filiere": "Génie logiciel", "note": 15.5 },
+ { "id": 2, "nom": "Moussa Ba", "filiere": "Réseaux et télécoms", "note": 12 },
+ { "id": 3, "nom": "Fatou Ndiaye", "filiere": "Data science", "note": 17 },
+ { "id": 4, "nom": "Ibrahima Sarr", "filiere": "Génie logiciel", "note": 9.5 },
+ { "id": 5, "nom": "Aminata Fall", "filiere": "Cybersécurité", "note": 13 }
+]
